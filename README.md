@@ -11,7 +11,7 @@ The retained `preview-site/production-ready/` directory supplies the content and
 Building locally does not publish. Deploy only the generated `bauhaus-site/production-ready/` package after approval.
 
 All previous downloads and legacy page redirects remain available. The CV, course flyers, bibliography, member photos and group photo are preserved.
-The homepage figure is an illustrative analytic Gaussian-mixture conditioning diagram, not an experimental result.
+The homepage figure shows synthetic trajectories, a model fitted using whole-trajectory rewards, and its density after conditioning on one noisy reading.
 Research project figure attribution and license information remain in the retained source and the linked project pages.
 
 The previous source and published site are retained on the `backup/pre-minimal-redesign-2026-11-13-source` and `backup/pre-minimal-redesign-2026-11-13-published` branches, with local archives in the managed workspace.
